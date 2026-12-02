@@ -3,25 +3,15 @@
 </p><p align="center">
   <a href="https://www.linkedin.com/in/miranda-aguero/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7155A5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Costa%20Rica-34304D?style=for-the-badge" alt="Costa Rica" />
-</p>About me
-I'm a software developer interested in building intuitive, scalable and meaningful digital solutions. I enjoy combining thoughtful user interfaces with reliable backend systems and turning complex problems into practical applications.
-- Full-stack development and software engineering
-- Artificial intelligence and data-driven applications
-- Continuous learning, clean code and collaborative development
-Tech stack
-Frontend
-<p><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js" /></p>
-Backend & databases
-<p><img src="https://skillicons.dev/icons?i=nodejs,express,py,mongodb,mysql&theme=dark" alt="Node.js, Express, Python, MongoDB, MySQL" /></p>
-Development tools
-<p><img src="https://skillicons.dev/icons?i=git,github,vite,vscode,postman&theme=dark" alt="Git, GitHub, Vite, VS Code, Postman" /></p>Featured projects
-Project	Focus
-NYC Taxi Analytics	Big data processing and analytics
-Explore my repositories	Software development and personal projects
-
-
-GitHub activity
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=miranda-aguerodev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c4a6ff&icon_color=a78bfa&text_color=c9d1d9" alt="GitHub statistics" />
-  <img width="39%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miranda-aguerodev&layout=compact&hide_border=true&bg_color=0d1117&title_color=c4a6ff&text_color=c9d1d9" alt="Most used languages" />
-</p><p align="center"><a href="https://github.com/miranda-aguerodev">View my contribution history</a></p><p align="center"><i>Always learning. Always building.</i></p><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:192039,100:7155a5&height=90&section=footer" alt="" />
+</p><h2>About me</h2><p>I'm a software developer interested in building intuitive, scalable and meaningful digital solutions. I enjoy combining thoughtful user interfaces with reliable backend systems and turning complex problems into practical applications.</p><ul>
+<li>Full-stack development and software engineering</li>
+<li>Artificial intelligence and data-driven applications</li>
+<li>Continuous learning, clean code and collaborative development</li>
+</ul><h2>Tech stack</h2><h3>Frontend</h3><p><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js" /></p><h3>Backend & databases</h3><p><img src="https://skillicons.dev/icons?i=nodejs,express,py,mongodb,mysql&theme=dark" alt="Node.js, Express, Python, MongoDB, MySQL" /></p><h3>Development tools</h3><p><img src="https://skillicons.dev/icons?i=git,github,vite,vscode,postman&theme=dark" alt="Git, GitHub, Vite, VS Code, Postman" /></p><h2>Featured projects</h2>
+<table>
+<tr><th>Project</th><th>Focus</th></tr>
+<tr><td><a href="https://github.com/megan24zamora-alt/repo-nyc-taxi-cloud-analisis-grupo03">NYC Taxi Analytics</a></td><td>Big data processing and analytics</td></tr>
+<tr><td><a href="https://github.com/miranda-aguerodev?tab=repositories">Explore my repositories</a></td><td>Software development and personal projects</td></tr>
+</table><h2>GitHub activity</h2>
+<p align="center"><a href="https://github.com/miranda-aguerodev?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-7155A5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore repositories" /></a></p>
+<p align="center">My contribution history is available directly below on my GitHub profile.</p><p align="center"><i>Always learning. Always building.</i></p><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:192039,100:7155a5&height=90&section=footer" alt="" />
